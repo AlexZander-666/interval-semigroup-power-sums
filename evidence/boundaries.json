@@ -1,0 +1,19 @@
+{
+  "multiplicity": [
+    2,
+    80
+  ],
+  "effective_widths": [
+    1,
+    2
+  ],
+  "low_width_inputs": 157,
+  "width_reduction_inputs": 237,
+  "without_redundant_generators": 79,
+  "with_redundant_generators": 158,
+  "multiplicity_one_checks": 16,
+  "source": "additive membership via all allowed last summands",
+  "positive_cases": "exact series identity through numerator and constant tail",
+  "odd_width_two": "exact conductor and twice the gap count minus conductor",
+  "result": "PASS"
+}

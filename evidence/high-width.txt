@@ -1,0 +1,7 @@
+Original generator recurrence through first run; integer Newton recurrence.
+Domain 4 <= m <= 60 and 3 <= h < m.
+all: 1653
+t=1: 57
+even t: 1135
+h=3 original residue: 19
+adjacent at first transition: 161

@@ -1,0 +1,20 @@
+import IntervalAllWidths
+
+#print axioms IntervalMembership.lengthMember_iff
+#print axioms IntervalOriginal.member_iff_mem_closure_Icc
+#print axioms IntervalMain.four_consecutive
+#print axioms IntervalMain.both_sides
+#print axioms IntervalConclusion.power_sum
+#print axioms IntervalClassification.memberSeries_min
+#print axioms IntervalClassification.numerator_one
+#print axioms IntervalClassification.member_even_width_two
+#print axioms IntervalClassification.even_width_two_disjoint
+#print axioms IntervalWidthOne.member_iff_existsUnique_normalForm
+#print axioms IntervalWidthOne.series_cross_mul
+#print axioms IntervalWidthOne.numerator_eq
+#print axioms IntervalWidthOne.root_pow_eq_one
+#print axioms IntervalUnitRoots.coefficient_constraint
+#print axioms IntervalClassification.odd_width_two_off_circle
+#print axioms IntervalEvenWidthTwo.numerator_eq
+#print axioms IntervalEvenWidthTwo.root_of_unity
+#print axioms IntervalAllWidths.classification

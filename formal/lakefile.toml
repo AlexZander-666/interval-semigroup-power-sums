@@ -1,0 +1,68 @@
+name = "interval_semigroup"
+version = "0.1.0"
+defaultTargets = ["IntervalAllWidthsAudit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "IntervalMembership"
+
+[[lean_lib]]
+name = "IntervalSparse"
+
+[[lean_lib]]
+name = "IntervalRoots"
+
+[[lean_lib]]
+name = "IntervalGhost"
+
+[[lean_lib]]
+name = "IntervalLog"
+
+[[lean_lib]]
+name = "IntervalAudit"
+
+[[lean_lib]]
+name = "IntervalModuli"
+
+[[lean_lib]]
+name = "IntervalConclusion"
+
+[[lean_lib]]
+name = "IntervalOriginal"
+
+[[lean_lib]]
+name = "IntervalMain"
+
+[[lean_lib]]
+name = "IntervalClassification"
+
+[[lean_lib]]
+name = "UnitRoots"
+
+[[lean_lib]]
+name = "IntervalOddRoots"
+
+[[lean_lib]]
+name = "IntervalWidthOne"
+
+[[lean_lib]]
+name = "IntervalEvenSeries"
+
+[[lean_lib]]
+name = "IntervalEvenWidthTwo"
+
+[[lean_lib]]
+name = "IntervalAllWidths"
+
+[[lean_lib]]
+name = "IntervalAllWidthsAudit"
+
+[[lean_lib]]
+name = "IntervalBridge"
+
+[[lean_lib]]
+name = "IntervalClaims"
