@@ -1,0 +1,23 @@
+replayed IntervalAllWidths
+replayed IntervalAllWidthsAudit
+replayed IntervalAudit
+replayed IntervalBridge
+replayed IntervalClaims
+replayed IntervalClassification
+replayed IntervalConclusion
+replayed IntervalEvenSeries
+replayed IntervalEvenWidthTwo
+replayed IntervalGhost
+replayed IntervalLog
+replayed IntervalMain
+replayed IntervalMembership
+replayed IntervalModuli
+replayed IntervalOddRoots
+replayed IntervalOriginal
+replayed IntervalRoots
+replayed IntervalSparse
+replayed IntervalWidthOne
+replayed UnitRoots
+'IntervalBridge.all_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalBridge.high_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 20

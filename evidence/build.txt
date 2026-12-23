@@ -1,0 +1,74 @@
+source 6e3fdbfe23f85b5dd2725525b42f4dd4f7b052d8
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+built IntervalSparse
+built IntervalRoots
+built IntervalMembership
+built IntervalGhost
+built IntervalModuli
+built IntervalOriginal
+built UnitRoots
+built IntervalLog
+built IntervalConclusion
+built IntervalWidthOne
+built IntervalClassification
+built IntervalOddRoots
+built IntervalMain
+built IntervalEvenSeries
+'IntervalMembership.lengthMember_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalMembership.conductor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalMembership.coeff_P_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalMembership.natDegree_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalMembership.monic_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalMembership.geometric_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalOriginal.member_iff_mem_closure_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalOriginal.closure_Icc_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalOriginal.P_eq_one_sub_X_mul_memberSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalSparse.coeff_U_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalSparse.k_lt' depends on axioms: [propext, Quot.sound]
+'IntervalSparse.not_dvd_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalSparse.add_not_dvd_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalGhost.ghost_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLog.sparse_ghost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLog.geometric_ghost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLog.interval_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalRoots.ghost_eq_sum_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalConclusion.power_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalConclusion.norm_exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalModuli.inside_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalMain.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalMain.four_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+built IntervalAudit
+built IntervalEvenWidthTwo
+built IntervalAllWidths
+'IntervalMembership.lengthMember_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalOriginal.member_iff_mem_closure_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalMain.four_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalMain.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalConclusion.power_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalClassification.memberSeries_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalClassification.numerator_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalClassification.member_even_width_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalClassification.even_width_two_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalWidthOne.member_iff_existsUnique_normalForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalWidthOne.series_cross_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalWidthOne.numerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalWidthOne.root_pow_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalUnitRoots.coefficient_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalClassification.odd_width_two_off_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalEvenWidthTwo.numerator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalEvenWidthTwo.root_of_unity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalAllWidths.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+built IntervalAllWidthsAudit
+built IntervalBridge
+built IntervalClaims
+'IntervalBridge.all_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalBridge.high_width' depends on axioms: [propext, Classical.choice, Quot.sound]
